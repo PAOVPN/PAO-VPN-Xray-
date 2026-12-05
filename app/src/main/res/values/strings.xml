@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">PAO TM VPN</string>
+    <string name="update_servers">Update Servers</string>
+    <string name="updating_servers">Updating…</string>
+    <string name="connect">CONNECT</string>
+    <string name="disconnect">DISCONNECT</string>
+    <string name="connecting">CONNECTING</string>
+    <string name="status_disconnected">Not Protected</string>
+    <string name="status_connecting">Establishing Tunnel…</string>
+    <string name="status_connected">Protected • Encrypted</string>
+    <string name="status_error">Connection Error</string>
+    <string name="select_server">Select Server</string>
+    <string name="no_servers_available">No servers available. Tap Update Servers or import a VLESS/VMess link.</string>
+    <string name="import_link">Import Link</string>
+    <string name="ping_test">Test Ping</string>
+    <string name="vpn_notification_channel_name">PAO TM VPN Connection</string>
+    <string name="vpn_notification_title">PAO TM VPN</string>
+    <string name="vpn_notification_connected">Connected to %1$s</string>
+    <string name="vpn_notification_connecting">Connecting to %1$s…</string>
+    <string name="action_disconnect">Disconnect</string>
+</resources>

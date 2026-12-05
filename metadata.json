@@ -1,0 +1,6 @@
+{
+  "name": "PAO TM VPN",
+  "description": "Native Android V2Ray/Xray VPN client supporting VLESS and VMess connections with remote server list updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
